@@ -1,0 +1,5 @@
+{
+  "name": "LingoCall: Real-Time Voice Translator",
+  "description": "A 2-way real-time voice translation app for international calls, supporting multiple languages with high-quality AI translation.",
+  "requestFramePermissions": ["microphone"]
+}
